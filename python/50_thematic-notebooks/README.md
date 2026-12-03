@@ -11,6 +11,7 @@ End-to-end applied use cases. Each notebook stitches data access, processing, an
 | [flood-mapping/flood-ndwi.ipynb](./flood-mapping/flood-ndwi.ipynb) | Flood | Sentinel-2 | NDWI pre/post change detection (Cologne 2021 flood). |
 | [flood-mapping/flood-sar.ipynb](./flood-mapping/flood-sar.ipynb) | Flood | Sentinel-1 | SAR backscatter change to map flooded areas. |
 | [forest-fire/forest-fire.ipynb](./forest-fire/forest-fire.ipynb) | Wildfire | Sentinel-2 | Pre/near-real-time/post-fire NBR using `MultiResult`. |
+| [habitat-connectivity/habitat-connectivity.ipynb](./habitat-connectivity/habitat-connectivity.ipynb) | Habitat connectivity | LCFM land cover | `raster_to_vector` + vector UDF (GeoPandas, SciPy graph) to find connected and isolated habitat patches (port of Antwerp). |
 | [heatwave/heatwave-nl.ipynb](./heatwave/heatwave-nl.ipynb) | Heatwave | Sentinel-3 LST | Detect Dutch-plan heatwaves from thermal data. |
 | [land-cover-statistics/land-cover-country-lcfm.ipynb](./land-cover-statistics/land-cover-country-lcfm.ipynb) | Land cover | LCFM + Eurostat | Zonal land-cover statistics per region. |
 | [landslide-ndvi/landslide-ndvi.ipynb](./landslide-ndvi/landslide-ndvi.ipynb) | Landslide | Sentinel-2 | NDVI difference + thresholding for landslide detection. |
