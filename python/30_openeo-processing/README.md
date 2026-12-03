@@ -25,7 +25,7 @@ If you want to access an existing product rather than derive a new one, start wi
 | [scl-dilation-mask/scl-dilation-mask.ipynb](./scl-dilation-mask/scl-dilation-mask.ipynb) | Sentinel-2 SCL | morphological ops, convolution | Conservative cloud/shadow mask via Gaussian dilation. |
 | [sentinel1-stats/sentinel1-stats.ipynb](./sentinel1-stats/sentinel1-stats.ipynb) | Sentinel-1 GRD | `apply_dimension`, UDP publishing | Aggregate SAR statistics and publish them as a UDP. |
 | [statistical-data-fill/statistical-data-fill.ipynb](./statistical-data-fill/statistical-data-fill.ipynb) | Sentinel-2 L2A | UDF (Lowess), cloud masking | Fill time-series gaps with Lowess smoothing in a UDF. |
-| [vector-cube-udf/vector-cube-for-habitat-connectivity.ipynb](./vector-cube-udf/vector-cube-udf.ipynb) | LCFM land cover | `raster_to_vector`, vector UDF, `apply_dimension` | Introduction to vector cubes: polygonise tree-cover patches and build a habitat connectivity graph with a GeoPandas/SciPy UDF (port of Antwerp). |
+| [vector-cube-udf/vector-cube-for-habitat-connect.ipynb](./vector-cube-udf/vector-cube-udf.ipynb) | LCFM land cover | `raster_to_vector`, vector UDF, `apply_dimension` | Introduction to vector cubes: polygonise tree-cover patches and build a habitat connectivity graph with a GeoPandas/SciPy UDF (port of Antwerp). |
 | [biopar/biopar-service.ipynb](./biopar/biopar-service.ipynb) | Sentinel-2 L2A | UDP execution | Derive biophysical parameters (LAI, FAPAR, FCOVER, …) via the BioPAR UDP. |
 
 ## Typical workflow
