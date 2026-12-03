@@ -3,7 +3,7 @@
 Run on a vector cube via ``apply_dimension(process=udf, dimension="geometry")``.
 Each polygon is a node; two polygons are connected when the shortest distance
 between them is at most ``max_distance_m``. Connected groups are found with the SciPy
-sparse graph routines (NetworkX is not available in the backend UDF runtime).
+sparse graph routines (NetworkX is not available in the default backend UDF runtime).
 Assumes the geometries are in a projected CRS with metre units.
 
 Context parameters (all optional):
