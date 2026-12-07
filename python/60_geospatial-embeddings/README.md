@@ -19,7 +19,7 @@ These notebooks show different ways to compress or transform EO data:
 | [dimensionality-reduction/dimensionality-reduction.ipynb](./dimensionality-reduction/dimensionality-reduction.ipynb) | Sentinel-2 | `apply_dimension`, UDF (PCA) | PCA-based dimensionality reduction for ML preprocessing. See the [subfolder README](./dimensionality-reduction/README.md). |
 | [tessera/tessera-embedding.ipynb](./tessera/tessera-embedding.ipynb) | Sentinel-1 + Sentinel-2 | PyTorch UDF | Generate 128-band TESSERA pixel embeddings. See the [subfolder README](./tessera/README.md). |
 | [terramind/terramind-embedding.ipynb](./terramind/terramind-embedding.ipynb) | Sentinel-1 + Sentinel-2 | ONNX UDF | Generate 768-band TerraMind pixel embeddings for downstream land-cover and geospatial ML workflows. See the [subfolder README](./terramind/README.md). |
-| [thor/thor-embedding.ipynb](./thor/thor-embedding.ipynb) | Sentinel-1 + Sentinel-2 + Sentinel-3 | ONNX UDF, `apply_neighborhood` | Generate THOR patch embeddings unifying SAR, MSI and OLCI/SLSTR in one compute-adaptive backbone. See the [subfolder README](./thor/README.md). |
+| [thor/thor-embedding.ipynb](./thor/thor-embedding.ipynb) | Sentinel-1 + Sentinel-2 + Sentinel-3 | ONNX, `predict_onnx` | Generate THOR patch embeddings unifying SAR, MSI and OLCI/SLSTR in one compute-adaptive backbone, then detect the 2021 lava field on La Palma, check it against the Copernicus EMS lava outline and compare few-shot linear probes. See the [subfolder README](./thor/README.md). |
 
 ## Choosing an example
 

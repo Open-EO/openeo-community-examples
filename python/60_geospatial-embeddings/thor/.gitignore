@@ -1,0 +1,9 @@
+# Downloaded and generated model files
+thor_v1_*_gc*/
+*.zip
+*.onnx
+*.onnx.data
+thor_v1_*.stac.json
+
+# Job results
+results/
